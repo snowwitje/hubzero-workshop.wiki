@@ -8,9 +8,9 @@ This 3hr session will consist of a mixture of short lectures and hands on exerci
 
 1. Typical development process for academic simulation tools
 1. Types of simulation tools seen in the wild 
-   a. Command line 
-   b. X based - Rappture, KDE, GTK, WxWidgets, Tk, 
-   c. JavaScript based - Jupyter, R Shiny
+   * a. Command line 
+   * b. X based - Rappture, KDE, GTK, WxWidgets, Tk, 
+   * c. JavaScript based - Jupyter, R Shiny
 1. HUBzero resources for building simulation tools
    a. Workspace Introduction hands on
    b. Rappture Introduction hands on
