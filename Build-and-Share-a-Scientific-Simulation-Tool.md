@@ -12,14 +12,14 @@ This 3hr session will consist of a mixture of short lectures and hands on exerci
    * b. X based - Rappture, KDE, GTK, WxWidgets, Tk, 
    * c. JavaScript based - Jupyter, R Shiny
 1. HUBzero resources for building simulation tools
-   a. Workspace Introduction hands on
-   b. Rappture Introduction hands on
-   c. Source code repository hands on
+   * a. Workspace Introduction hands on
+   * b. Rappture Introduction hands on
+   * c. Source code repository hands on
 1. Building an X windows based simulation
-   a. Build a Rappture tool hands on
-   b. Publish an X based simulation tool hands on
+   * a. Build a Rappture tool hands on
+   * b. Publish an X based simulation tool hands on
 1. Building a Javascript based simulation
-   a. Build a Jupyter Notebook hands on
-   b. Publish a Jupyter Notebook on the HUB hands on
+   * a. Build a Jupyter Notebook hands on
+   * b. Publish a Jupyter Notebook on the HUB hands on
 1. Incorporating supercomputing resources.
 1. Conclusion
